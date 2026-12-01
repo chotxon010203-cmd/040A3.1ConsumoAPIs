@@ -1,0 +1,15 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+/.atl/
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local-only deliverables: the shared repo carries application code only.
+/README.md
+/docs/
+/odd/
