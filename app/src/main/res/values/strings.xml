@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">040A3.1ConsumoAPIs</string>
+
+    <string name="pokedex_title">Pokédex</string>
+    <string name="pokedex_loading">Cargando Pokémon…</string>
+    <string name="pokedex_end">Ese es todo el listado.</string>
+    <string name="pokedex_refresh">Recargar</string>
+    <string name="pokedex_retry">Reintentar</string>
+    <string name="pokedex_load_more">Cargar más</string>
+    <string name="pokedex_back">Volver</string>
+
+    <string name="error_offline">Sin conexión con PokéAPI. Revisa tu red e inténtalo de nuevo.</string>
+    <string name="error_http">PokéAPI no pudo responder esta solicitud.</string>
+    <string name="error_unknown">Algo salió mal al leer PokéAPI.</string>
+
+    <string name="detail_loading">Cargando ficha…</string>
+    <string name="detail_height">Altura</string>
+    <string name="detail_weight">Peso</string>
+    <string name="detail_abilities">Habilidades</string>
+    <string name="detail_stats">Estadísticas base</string>
+    <string name="detail_height_value">%1$.1f m</string>
+    <string name="detail_weight_value">%1$.1f kg</string>
+    <string name="detail_ability_hidden">%1$s (oculta)</string>
+
+    <string name="sprite_of">Ilustración de %1$s</string>
+</resources>
